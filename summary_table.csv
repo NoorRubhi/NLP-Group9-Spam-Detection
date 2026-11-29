@@ -1,0 +1,5 @@
+Model,Clean acc,Clean macro F1,Clean spam recall,Noisy acc,Noisy macro F1,Noisy spam recall,Noisy spam precision,Drop in macro F1
+TF-IDF + LR (clean-only),0.9868,0.9729,0.9187,0.9796,0.9582,0.8943,0.9649,0.0148
+TF-IDF + LR (augmented),0.988,0.9755,0.9268,0.9808,0.9605,0.8943,0.9735,0.015
+MiniLM + LR (clean-only),0.9856,0.9704,0.9106,0.9724,0.9457,0.9187,0.8968,0.0247
+MiniLM + LR (augmented),0.976,0.9503,0.8699,0.9712,0.9408,0.8618,0.9381,0.0095

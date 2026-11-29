@@ -1,0 +1,3 @@
+Method,Change in noisy macro F1,Change in clean macro F1,Change in drop,Change in noisy spam recall
+TF-IDF + LR,0.0023,0.0026,0.0002,0.0
+MiniLM + LR,-0.0049,-0.0201,-0.0152,-0.0569
